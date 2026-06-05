@@ -1,0 +1,13 @@
+body {
+    width: 500px;
+    margin: 0 auto;
+}
+
+img {
+    height: auto;
+    width: 500px;
+}
+
+h1 {
+    text-align: center;
+}
